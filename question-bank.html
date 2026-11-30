@@ -32,8 +32,8 @@ if(new URLSearchParams(location.search).get("embedded")==="1")document.documentE
 <section id="bootPanel" class="panel"><h2>প্রশ্ন ব্যাংক প্রস্তুত হচ্ছে…</h2><p class="msg">লগইন অবস্থা যাচাই করা হচ্ছে। একটু অপেক্ষা করুন।</p></section>
 <section id="loginPanel" class="panel hidden"><h2>অ্যাডমিন প্রবেশ</h2><form id="loginForm"><div class="editgrid"><input id="email" class="full" type="email" placeholder="অ্যাডমিন ইমেইল" required><input id="password" class="full" type="password" placeholder="পাসওয়ার্ড" required><button class="btn full" type="submit">লগইন</button></div></form><p id="loginMsg" class="msg"></p></section>
 <div id="app" class="hidden">
-<section class="panel"><h2>প্রশ্ন ফিল্টারিং</h2><div class="filters">
-<select id="typeFilter"><option value="">সব ধরনের প্রশ্ন</option><option value="mcq">MCQ</option><option value="cq">CQ</option></select>
+<section class="panel"><h2>প্রশ্ন খুঁজুন</h2><div class="filters">
+<select id="typeFilter" aria-hidden="true" tabindex="-1" style="display:none!important"><option value="">সব ধরনের প্রশ্ন</option><option value="mcq">MCQ</option><option value="cq">CQ</option></select>
 <select id="categoryFilter"><option value="">সব শ্রেণি</option></select>
 <select id="folderFilter"><option value="">সব বিষয়</option></select>
 <select id="chapterFilter"><option value="">সব অধ্যায়</option></select>
